@@ -1,6 +1,6 @@
 {
   "twelveHourClock": false,
-  "showSeconds": true,
+  "showSeconds": false,
   "theme": "gruvbox-dark",
   "collections": [
     {
