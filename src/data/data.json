@@ -4,7 +4,7 @@
   "theme": "gruvbox-dark",
   "collections": [
     {
-      "name": "S",
+      "name": "Social",
       "links": [
         { "name": "Instagram", "link": "https://instagram.com" },
         { "name": "Reddit", "link": "https://reddit.com" },
